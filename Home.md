@@ -1,1 +1,1 @@
-Welcome to the redux wiki!
+繁體中文 redux 文件翻譯： http://chentsulin.github.io/redux/
